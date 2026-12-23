@@ -261,6 +261,10 @@ function ProductList({ onHomeClick }) {
         setShowCart(false);
     };
 
+    const handleCheckoutShopping = () => {
+        alert('Functionality to be added for future reference');
+    };
+
     const [addedToCart, setAddedToCart] = useState({});
 
     const handleAddToCart = (product) => {
@@ -325,7 +329,7 @@ function ProductList({ onHomeClick }) {
                     ))}
                 </div>
             ) : (
-                <CartItem onContinueShopping={handleContinueShopping} />
+                <CartItem onContinueShopping={handleContinueShopping} onCheckoutShopping={handleCheckoutShopping} />
             )}
         </div>
     );
